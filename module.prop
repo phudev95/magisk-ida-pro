@@ -1,0 +1,6 @@
+id=magisk-ida-pro
+name=MagiskIDA
+version=1.0.0
+versionCode=1000
+author=Phu Phan
+description=Automatically deploys and manages IDA Pro Android server for remote debugging and reverse engineering on Android devices
